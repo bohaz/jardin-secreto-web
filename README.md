@@ -59,7 +59,7 @@ Flujo de ramas: `feature/*` → PR a `development` → PR a `main`.
 
 El hero y la galería de interiores usan fotos gratuitas de [Pexels](https://www.pexels.com/license/) enlazadas desde su CDN, porque las fotos de Instagram no tienen resolución suficiente a pantalla completa:
 
-- Hero: Maria Orlova — https://www.pexels.com/photo/4947357/
+- Hero: Rachel Claire — https://www.pexels.com/photo/8112856/
 - Interiores: Matheus Bertelli (9056661, 9056703), juliane Monari (29141327), Ahmed Aqeely (14465274)
 
 ## Pendientes antes de entregar al cliente
