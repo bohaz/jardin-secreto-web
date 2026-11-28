@@ -5,7 +5,7 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 ## [1.1.1] - 2026-11-27
 
 ### Cambiado
-- Hero con la foto real de la cabaña para 8 personas en lugar de la foto de relleno.
+- Hero con una foto profesional de Pexels (Rachel Claire) en lugar de la anterior.
 
 ## [1.1.0] - 2026-11-27
 
